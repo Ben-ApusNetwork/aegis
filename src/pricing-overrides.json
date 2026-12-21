@@ -1,0 +1,157 @@
+{
+  "openai": {
+    "gpt-5.4": {
+      "inputMicrosPer1m": 2500000,
+      "outputMicrosPer1m": 15000000,
+      "cacheReadMicrosPer1m": 250000,
+      "cacheWrite5mMicrosPer1m": 0,
+      "cacheWrite1hMicrosPer1m": 0
+    },
+    "gpt-5": {
+      "inputMicrosPer1m": 1250000,
+      "outputMicrosPer1m": 10000000,
+      "cacheReadMicrosPer1m": 125000,
+      "cacheWrite5mMicrosPer1m": 0,
+      "cacheWrite1hMicrosPer1m": 0
+    },
+    "gpt-5-mini": {
+      "inputMicrosPer1m": 250000,
+      "outputMicrosPer1m": 2000000,
+      "cacheReadMicrosPer1m": 25000,
+      "cacheWrite5mMicrosPer1m": 0,
+      "cacheWrite1hMicrosPer1m": 0
+    },
+    "gpt-4.1": {
+      "inputMicrosPer1m": 2000000,
+      "outputMicrosPer1m": 8000000,
+      "cacheReadMicrosPer1m": 500000,
+      "cacheWrite5mMicrosPer1m": 0,
+      "cacheWrite1hMicrosPer1m": 0
+    },
+    "gpt-4.1-mini": {
+      "inputMicrosPer1m": 400000,
+      "outputMicrosPer1m": 1600000,
+      "cacheReadMicrosPer1m": 100000,
+      "cacheWrite5mMicrosPer1m": 0,
+      "cacheWrite1hMicrosPer1m": 0
+    },
+    "gpt-4o": {
+      "inputMicrosPer1m": 2500000,
+      "outputMicrosPer1m": 10000000,
+      "cacheReadMicrosPer1m": 1250000,
+      "cacheWrite5mMicrosPer1m": 0,
+      "cacheWrite1hMicrosPer1m": 0
+    },
+    "gpt-4o-mini": {
+      "inputMicrosPer1m": 150000,
+      "outputMicrosPer1m": 600000,
+      "cacheReadMicrosPer1m": 75000,
+      "cacheWrite5mMicrosPer1m": 0,
+      "cacheWrite1hMicrosPer1m": 0
+    },
+    "o3": {
+      "inputMicrosPer1m": 2000000,
+      "outputMicrosPer1m": 8000000,
+      "cacheReadMicrosPer1m": 500000,
+      "cacheWrite5mMicrosPer1m": 0,
+      "cacheWrite1hMicrosPer1m": 0
+    },
+    "o4-mini": {
+      "inputMicrosPer1m": 1100000,
+      "outputMicrosPer1m": 4400000,
+      "cacheReadMicrosPer1m": 275000,
+      "cacheWrite5mMicrosPer1m": 0,
+      "cacheWrite1hMicrosPer1m": 0
+    },
+    "codex-mini-latest": {
+      "inputMicrosPer1m": 1500000,
+      "outputMicrosPer1m": 6000000,
+      "cacheReadMicrosPer1m": 375000,
+      "cacheWrite5mMicrosPer1m": 0,
+      "cacheWrite1hMicrosPer1m": 0
+    }
+  },
+  "anthropic": {
+    "claude-opus-4-6": {
+      "inputMicrosPer1m": 5000000,
+      "outputMicrosPer1m": 25000000,
+      "cacheReadMicrosPer1m": 500000,
+      "cacheWrite5mMicrosPer1m": 6250000,
+      "cacheWrite1hMicrosPer1m": 10000000
+    },
+    "claude-opus-4-5": {
+      "inputMicrosPer1m": 5000000,
+      "outputMicrosPer1m": 25000000,
+      "cacheReadMicrosPer1m": 500000,
+      "cacheWrite5mMicrosPer1m": 6250000,
+      "cacheWrite1hMicrosPer1m": 10000000
+    },
+    "claude-sonnet-4-6": {
+      "inputMicrosPer1m": 3000000,
+      "outputMicrosPer1m": 15000000,
+      "cacheReadMicrosPer1m": 300000,
+      "cacheWrite5mMicrosPer1m": 3750000,
+      "cacheWrite1hMicrosPer1m": 6000000,
+      "longContextThresholdTokens": 200000,
+      "longContextInputBps": 20000,
+      "longContextOutputBps": 15000
+    },
+    "claude-sonnet-4-5": {
+      "inputMicrosPer1m": 3000000,
+      "outputMicrosPer1m": 15000000,
+      "cacheReadMicrosPer1m": 300000,
+      "cacheWrite5mMicrosPer1m": 3750000,
+      "cacheWrite1hMicrosPer1m": 6000000,
+      "longContextThresholdTokens": 200000,
+      "longContextInputBps": 20000,
+      "longContextOutputBps": 15000
+    },
+    "claude-3-7-sonnet": {
+      "inputMicrosPer1m": 3000000,
+      "outputMicrosPer1m": 15000000,
+      "cacheReadMicrosPer1m": 300000,
+      "cacheWrite5mMicrosPer1m": 3750000,
+      "cacheWrite1hMicrosPer1m": 6000000
+    },
+    "claude-haiku-4-5": {
+      "inputMicrosPer1m": 1000000,
+      "outputMicrosPer1m": 5000000,
+      "cacheReadMicrosPer1m": 100000,
+      "cacheWrite5mMicrosPer1m": 1250000,
+      "cacheWrite1hMicrosPer1m": 2000000
+    },
+    "claude-3-5-haiku": {
+      "inputMicrosPer1m": 800000,
+      "outputMicrosPer1m": 4000000,
+      "cacheReadMicrosPer1m": 80000,
+      "cacheWrite5mMicrosPer1m": 1000000,
+      "cacheWrite1hMicrosPer1m": 1600000
+    }
+  },
+  "gemini": {
+    "gemini-2.5-pro": {
+      "inputMicrosPer1m": 1250000,
+      "outputMicrosPer1m": 10000000,
+      "cacheReadMicrosPer1m": 312500,
+      "cacheWrite5mMicrosPer1m": 0,
+      "cacheWrite1hMicrosPer1m": 0,
+      "longContextThresholdTokens": 200000,
+      "longContextInputBps": 20000,
+      "longContextOutputBps": 15000
+    },
+    "gemini-2.5-flash": {
+      "inputMicrosPer1m": 300000,
+      "outputMicrosPer1m": 2500000,
+      "cacheReadMicrosPer1m": 75000,
+      "cacheWrite5mMicrosPer1m": 0,
+      "cacheWrite1hMicrosPer1m": 0
+    },
+    "gemini-2.0-flash": {
+      "inputMicrosPer1m": 100000,
+      "outputMicrosPer1m": 400000,
+      "cacheReadMicrosPer1m": 25000,
+      "cacheWrite5mMicrosPer1m": 0,
+      "cacheWrite1hMicrosPer1m": 0
+    }
+  }
+}

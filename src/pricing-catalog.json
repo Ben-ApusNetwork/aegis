@@ -1,0 +1,1649 @@
+{
+  "generatedAt": "2026-12-19T05:36:39.175Z",
+  "sources": [
+    "models.dev",
+    "litellm",
+    "local-overrides"
+  ],
+  "providers": {
+    "openai": {
+      "chat-latest": {
+        "inputMicrosPer1m": 5000000,
+        "outputMicrosPer1m": 30000000,
+        "cacheReadMicrosPer1m": 500000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "chatgpt-image-latest": {
+        "inputMicrosPer1m": 5000000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 1250000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "codex-mini-latest": {
+        "inputMicrosPer1m": 1500000,
+        "outputMicrosPer1m": 6000000,
+        "cacheReadMicrosPer1m": 375000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "computer-use-preview": {
+        "inputMicrosPer1m": 3000000,
+        "outputMicrosPer1m": 12000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "computer-use-preview-2025-03-11": {
+        "inputMicrosPer1m": 3000000,
+        "outputMicrosPer1m": 12000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "daybreak-blue-latest": {
+        "inputMicrosPer1m": 5000000,
+        "outputMicrosPer1m": 30000000,
+        "cacheReadMicrosPer1m": 500000,
+        "cacheWrite5mMicrosPer1m": 6250000,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "daybreak-red-latest": {
+        "inputMicrosPer1m": 12500000,
+        "outputMicrosPer1m": 75000000,
+        "cacheReadMicrosPer1m": 1250000,
+        "cacheWrite5mMicrosPer1m": 15625000,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "ft:gpt-3.5-turbo": {
+        "inputMicrosPer1m": 3000000,
+        "outputMicrosPer1m": 6000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "ft:gpt-3.5-turbo-0125": {
+        "inputMicrosPer1m": 3000000,
+        "outputMicrosPer1m": 6000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "ft:gpt-3.5-turbo-0613": {
+        "inputMicrosPer1m": 3000000,
+        "outputMicrosPer1m": 6000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "ft:gpt-3.5-turbo-1106": {
+        "inputMicrosPer1m": 3000000,
+        "outputMicrosPer1m": 6000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "ft:gpt-4-0613": {
+        "inputMicrosPer1m": 30000000,
+        "outputMicrosPer1m": 60000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "ft:gpt-4.1-2025-04-14": {
+        "inputMicrosPer1m": 3000000,
+        "outputMicrosPer1m": 12000000,
+        "cacheReadMicrosPer1m": 750000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "ft:gpt-4.1-mini-2025-04-14": {
+        "inputMicrosPer1m": 800000,
+        "outputMicrosPer1m": 3200000,
+        "cacheReadMicrosPer1m": 200000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "ft:gpt-4.1-nano-2025-04-14": {
+        "inputMicrosPer1m": 200000,
+        "outputMicrosPer1m": 800000,
+        "cacheReadMicrosPer1m": 50000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "ft:gpt-4o-2024-08-06": {
+        "inputMicrosPer1m": 3750000,
+        "outputMicrosPer1m": 15000000,
+        "cacheReadMicrosPer1m": 1875000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "ft:gpt-4o-2024-11-20": {
+        "inputMicrosPer1m": 3750000,
+        "outputMicrosPer1m": 15000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 1875000,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "ft:gpt-4o-mini-2024-07-18": {
+        "inputMicrosPer1m": 300000,
+        "outputMicrosPer1m": 1200000,
+        "cacheReadMicrosPer1m": 150000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "ft:o4-mini-2025-04-16": {
+        "inputMicrosPer1m": 4000000,
+        "outputMicrosPer1m": 16000000,
+        "cacheReadMicrosPer1m": 1000000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-3.5-turbo": {
+        "inputMicrosPer1m": 500000,
+        "outputMicrosPer1m": 1500000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-3.5-turbo-0125": {
+        "inputMicrosPer1m": 500000,
+        "outputMicrosPer1m": 1500000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-3.5-turbo-1106": {
+        "inputMicrosPer1m": 1000000,
+        "outputMicrosPer1m": 2000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-3.5-turbo-16k": {
+        "inputMicrosPer1m": 3000000,
+        "outputMicrosPer1m": 4000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-4": {
+        "inputMicrosPer1m": 30000000,
+        "outputMicrosPer1m": 60000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-4-0613": {
+        "inputMicrosPer1m": 30000000,
+        "outputMicrosPer1m": 60000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-4-1106-preview": {
+        "inputMicrosPer1m": 10000000,
+        "outputMicrosPer1m": 30000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-4-turbo": {
+        "inputMicrosPer1m": 10000000,
+        "outputMicrosPer1m": 30000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-4-turbo-2024-04-09": {
+        "inputMicrosPer1m": 10000000,
+        "outputMicrosPer1m": 30000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-4.1": {
+        "inputMicrosPer1m": 2000000,
+        "outputMicrosPer1m": 8000000,
+        "cacheReadMicrosPer1m": 500000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-4.1-2025-04-14": {
+        "inputMicrosPer1m": 2000000,
+        "outputMicrosPer1m": 8000000,
+        "cacheReadMicrosPer1m": 500000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-4.1-mini": {
+        "inputMicrosPer1m": 400000,
+        "outputMicrosPer1m": 1600000,
+        "cacheReadMicrosPer1m": 100000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-4.1-mini-2025-04-14": {
+        "inputMicrosPer1m": 400000,
+        "outputMicrosPer1m": 1600000,
+        "cacheReadMicrosPer1m": 100000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-4.1-nano": {
+        "inputMicrosPer1m": 100000,
+        "outputMicrosPer1m": 400000,
+        "cacheReadMicrosPer1m": 25000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-4.1-nano-2025-04-14": {
+        "inputMicrosPer1m": 100000,
+        "outputMicrosPer1m": 400000,
+        "cacheReadMicrosPer1m": 25000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-4o": {
+        "inputMicrosPer1m": 2500000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 1250000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-4o-2024-05-13": {
+        "inputMicrosPer1m": 5000000,
+        "outputMicrosPer1m": 15000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-4o-2024-08-06": {
+        "inputMicrosPer1m": 2500000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 1250000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-4o-2024-11-20": {
+        "inputMicrosPer1m": 2500000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 1250000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-4o-audio-preview-2024-12-17": {
+        "inputMicrosPer1m": 2500000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-4o-audio-preview-2025-06-03": {
+        "inputMicrosPer1m": 2500000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-4o-mini": {
+        "inputMicrosPer1m": 150000,
+        "outputMicrosPer1m": 600000,
+        "cacheReadMicrosPer1m": 75000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-4o-mini-2024-07-18": {
+        "inputMicrosPer1m": 150000,
+        "outputMicrosPer1m": 600000,
+        "cacheReadMicrosPer1m": 75000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-4o-mini-audio-preview-2024-12-17": {
+        "inputMicrosPer1m": 150000,
+        "outputMicrosPer1m": 600000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-4o-mini-realtime-preview-2024-12-17": {
+        "inputMicrosPer1m": 600000,
+        "outputMicrosPer1m": 2400000,
+        "cacheReadMicrosPer1m": 300000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-4o-mini-search-preview": {
+        "inputMicrosPer1m": 150000,
+        "outputMicrosPer1m": 600000,
+        "cacheReadMicrosPer1m": 75000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-4o-mini-search-preview-2025-03-11": {
+        "inputMicrosPer1m": 150000,
+        "outputMicrosPer1m": 600000,
+        "cacheReadMicrosPer1m": 75000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-4o-mini-transcribe": {
+        "inputMicrosPer1m": 1250000,
+        "outputMicrosPer1m": 5000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-4o-mini-transcribe-2025-03-20": {
+        "inputMicrosPer1m": 1250000,
+        "outputMicrosPer1m": 5000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-4o-mini-transcribe-2025-12-15": {
+        "inputMicrosPer1m": 1250000,
+        "outputMicrosPer1m": 5000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-4o-mini-tts": {
+        "inputMicrosPer1m": 600000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-4o-mini-tts-2025-03-20": {
+        "inputMicrosPer1m": 600000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-4o-mini-tts-2025-12-15": {
+        "inputMicrosPer1m": 600000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-4o-search-preview": {
+        "inputMicrosPer1m": 2500000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 1250000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-4o-search-preview-2025-03-11": {
+        "inputMicrosPer1m": 2500000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 1250000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-4o-transcribe": {
+        "inputMicrosPer1m": 2500000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-4o-transcribe-diarize": {
+        "inputMicrosPer1m": 2500000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5": {
+        "inputMicrosPer1m": 1250000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 125000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5-2025-08-07": {
+        "inputMicrosPer1m": 1250000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 125000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5-chat": {
+        "inputMicrosPer1m": 1250000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 125000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5-chat-latest": {
+        "inputMicrosPer1m": 1250000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 125000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5-codex": {
+        "inputMicrosPer1m": 1250000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 125000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5-mini": {
+        "inputMicrosPer1m": 250000,
+        "outputMicrosPer1m": 2000000,
+        "cacheReadMicrosPer1m": 25000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5-mini-2025-08-07": {
+        "inputMicrosPer1m": 250000,
+        "outputMicrosPer1m": 2000000,
+        "cacheReadMicrosPer1m": 25000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5-nano": {
+        "inputMicrosPer1m": 50000,
+        "outputMicrosPer1m": 400000,
+        "cacheReadMicrosPer1m": 5000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5-nano-2025-08-07": {
+        "inputMicrosPer1m": 50000,
+        "outputMicrosPer1m": 400000,
+        "cacheReadMicrosPer1m": 5000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5-pro": {
+        "inputMicrosPer1m": 15000000,
+        "outputMicrosPer1m": 120000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5-pro-2025-10-06": {
+        "inputMicrosPer1m": 15000000,
+        "outputMicrosPer1m": 120000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5-search-api": {
+        "inputMicrosPer1m": 1250000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 125000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5-search-api-2025-10-14": {
+        "inputMicrosPer1m": 1250000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 125000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5.1": {
+        "inputMicrosPer1m": 1250000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 125000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5.1-2025-11-13": {
+        "inputMicrosPer1m": 1250000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 125000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5.1-chat-latest": {
+        "inputMicrosPer1m": 1250000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 125000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5.1-codex": {
+        "inputMicrosPer1m": 1250000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 125000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5.1-codex-max": {
+        "inputMicrosPer1m": 1250000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 125000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5.1-codex-mini": {
+        "inputMicrosPer1m": 250000,
+        "outputMicrosPer1m": 2000000,
+        "cacheReadMicrosPer1m": 25000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5.2": {
+        "inputMicrosPer1m": 1750000,
+        "outputMicrosPer1m": 14000000,
+        "cacheReadMicrosPer1m": 175000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5.2-2025-12-11": {
+        "inputMicrosPer1m": 1750000,
+        "outputMicrosPer1m": 14000000,
+        "cacheReadMicrosPer1m": 175000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5.2-chat-latest": {
+        "inputMicrosPer1m": 1750000,
+        "outputMicrosPer1m": 14000000,
+        "cacheReadMicrosPer1m": 175000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5.2-codex": {
+        "inputMicrosPer1m": 1750000,
+        "outputMicrosPer1m": 14000000,
+        "cacheReadMicrosPer1m": 175000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5.2-pro": {
+        "inputMicrosPer1m": 21000000,
+        "outputMicrosPer1m": 168000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5.2-pro-2025-12-11": {
+        "inputMicrosPer1m": 21000000,
+        "outputMicrosPer1m": 168000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5.3-chat-latest": {
+        "inputMicrosPer1m": 1750000,
+        "outputMicrosPer1m": 14000000,
+        "cacheReadMicrosPer1m": 175000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5.3-codex": {
+        "inputMicrosPer1m": 1750000,
+        "outputMicrosPer1m": 14000000,
+        "cacheReadMicrosPer1m": 175000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5.4": {
+        "inputMicrosPer1m": 2500000,
+        "outputMicrosPer1m": 15000000,
+        "cacheReadMicrosPer1m": 250000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5.4-2026-03-05": {
+        "inputMicrosPer1m": 2500000,
+        "outputMicrosPer1m": 15000000,
+        "cacheReadMicrosPer1m": 250000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5.4-mini": {
+        "inputMicrosPer1m": 750000,
+        "outputMicrosPer1m": 4500000,
+        "cacheReadMicrosPer1m": 75000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5.4-mini-2026-03-17": {
+        "inputMicrosPer1m": 750000,
+        "outputMicrosPer1m": 4500000,
+        "cacheReadMicrosPer1m": 75000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5.4-nano": {
+        "inputMicrosPer1m": 200000,
+        "outputMicrosPer1m": 1250000,
+        "cacheReadMicrosPer1m": 20000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5.4-nano-2026-03-17": {
+        "inputMicrosPer1m": 200000,
+        "outputMicrosPer1m": 1250000,
+        "cacheReadMicrosPer1m": 20000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5.4-pro": {
+        "inputMicrosPer1m": 30000000,
+        "outputMicrosPer1m": 180000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5.4-pro-2026-03-05": {
+        "inputMicrosPer1m": 30000000,
+        "outputMicrosPer1m": 180000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5.5": {
+        "inputMicrosPer1m": 5000000,
+        "outputMicrosPer1m": 30000000,
+        "cacheReadMicrosPer1m": 500000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5.5-2026-04-23": {
+        "inputMicrosPer1m": 5000000,
+        "outputMicrosPer1m": 30000000,
+        "cacheReadMicrosPer1m": 500000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5.5-cyber": {
+        "inputMicrosPer1m": 12500000,
+        "outputMicrosPer1m": 75000000,
+        "cacheReadMicrosPer1m": 1250000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5.5-cyber-preview": {
+        "inputMicrosPer1m": 12500000,
+        "outputMicrosPer1m": 75000000,
+        "cacheReadMicrosPer1m": 1250000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5.5-pro": {
+        "inputMicrosPer1m": 30000000,
+        "outputMicrosPer1m": 180000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5.5-pro-2026-04-23": {
+        "inputMicrosPer1m": 30000000,
+        "outputMicrosPer1m": 180000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5.6": {
+        "inputMicrosPer1m": 5000000,
+        "outputMicrosPer1m": 30000000,
+        "cacheReadMicrosPer1m": 500000,
+        "cacheWrite5mMicrosPer1m": 6250000,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5.6-cyber": {
+        "inputMicrosPer1m": 12500000,
+        "outputMicrosPer1m": 75000000,
+        "cacheReadMicrosPer1m": 1250000,
+        "cacheWrite5mMicrosPer1m": 15625000,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5.6-luna": {
+        "inputMicrosPer1m": 200000,
+        "outputMicrosPer1m": 1200000,
+        "cacheReadMicrosPer1m": 20000,
+        "cacheWrite5mMicrosPer1m": 250000,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5.6-sol": {
+        "inputMicrosPer1m": 5000000,
+        "outputMicrosPer1m": 30000000,
+        "cacheReadMicrosPer1m": 500000,
+        "cacheWrite5mMicrosPer1m": 6250000,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-5.6-terra": {
+        "inputMicrosPer1m": 2000000,
+        "outputMicrosPer1m": 12000000,
+        "cacheReadMicrosPer1m": 200000,
+        "cacheWrite5mMicrosPer1m": 2500000,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-6-astra": {
+        "inputMicrosPer1m": 10000000,
+        "outputMicrosPer1m": 50000000,
+        "cacheReadMicrosPer1m": 1000000,
+        "cacheWrite5mMicrosPer1m": 12500000,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-6-astra-healthcare": {
+        "inputMicrosPer1m": 10000000,
+        "outputMicrosPer1m": 50000000,
+        "cacheReadMicrosPer1m": 1000000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-6-astra-law": {
+        "inputMicrosPer1m": 10000000,
+        "outputMicrosPer1m": 50000000,
+        "cacheReadMicrosPer1m": 1000000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-6-cyber": {
+        "inputMicrosPer1m": 20000000,
+        "outputMicrosPer1m": 100000000,
+        "cacheReadMicrosPer1m": 2000000,
+        "cacheWrite5mMicrosPer1m": 25000000,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-6-luna": {
+        "inputMicrosPer1m": 100000,
+        "outputMicrosPer1m": 500000,
+        "cacheReadMicrosPer1m": 10000,
+        "cacheWrite5mMicrosPer1m": 125000,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-6-luna-healthcare": {
+        "inputMicrosPer1m": 100000,
+        "outputMicrosPer1m": 500000,
+        "cacheReadMicrosPer1m": 10000,
+        "cacheWrite5mMicrosPer1m": 125000,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-6-rosalind": {
+        "inputMicrosPer1m": 10000000,
+        "outputMicrosPer1m": 50000000,
+        "cacheReadMicrosPer1m": 1000000,
+        "cacheWrite5mMicrosPer1m": 12500000,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-6-sol": {
+        "inputMicrosPer1m": 2000000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 200000,
+        "cacheWrite5mMicrosPer1m": 2500000,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-6.1-sol": {
+        "inputMicrosPer1m": 2000000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 100000,
+        "cacheWrite5mMicrosPer1m": 2500000,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-6.1-sol-healthcare": {
+        "inputMicrosPer1m": 2000000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 100000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-6.1-terra": {
+        "inputMicrosPer1m": 1000000,
+        "outputMicrosPer1m": 5000000,
+        "cacheReadMicrosPer1m": 50000,
+        "cacheWrite5mMicrosPer1m": 1250000,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-6.1-terra-healthcare": {
+        "inputMicrosPer1m": 1000000,
+        "outputMicrosPer1m": 5000000,
+        "cacheReadMicrosPer1m": 50000,
+        "cacheWrite5mMicrosPer1m": 1250000,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-6.2-astra": {
+        "inputMicrosPer1m": 8000000,
+        "outputMicrosPer1m": 40000000,
+        "cacheReadMicrosPer1m": 400000,
+        "cacheWrite5mMicrosPer1m": 10000000,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-6.2-astra-healthcare": {
+        "inputMicrosPer1m": 8000000,
+        "outputMicrosPer1m": 40000000,
+        "cacheReadMicrosPer1m": 400000,
+        "cacheWrite5mMicrosPer1m": 10000000,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-6.2-astra-law": {
+        "inputMicrosPer1m": 8000000,
+        "outputMicrosPer1m": 40000000,
+        "cacheReadMicrosPer1m": 400000,
+        "cacheWrite5mMicrosPer1m": 10000000,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-6.2-sol": {
+        "inputMicrosPer1m": 2000000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 100000,
+        "cacheWrite5mMicrosPer1m": 2500000,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-6.2-sol-healthcare": {
+        "inputMicrosPer1m": 2000000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 100000,
+        "cacheWrite5mMicrosPer1m": 2500000,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-6.3-astra": {
+        "inputMicrosPer1m": 8000000,
+        "outputMicrosPer1m": 40000000,
+        "cacheReadMicrosPer1m": 400000,
+        "cacheWrite5mMicrosPer1m": 10000000,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-6.3-astra-healthcare": {
+        "inputMicrosPer1m": 8000000,
+        "outputMicrosPer1m": 40000000,
+        "cacheReadMicrosPer1m": 400000,
+        "cacheWrite5mMicrosPer1m": 10000000,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-audio": {
+        "inputMicrosPer1m": 2500000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-audio-1.5": {
+        "inputMicrosPer1m": 2500000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-audio-2025-08-28": {
+        "inputMicrosPer1m": 2500000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-audio-mini": {
+        "inputMicrosPer1m": 600000,
+        "outputMicrosPer1m": 2400000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-audio-mini-2025-10-06": {
+        "inputMicrosPer1m": 600000,
+        "outputMicrosPer1m": 2400000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-audio-mini-2025-12-15": {
+        "inputMicrosPer1m": 600000,
+        "outputMicrosPer1m": 2400000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-daybreak-blue-latest": {
+        "inputMicrosPer1m": 5000000,
+        "outputMicrosPer1m": 30000000,
+        "cacheReadMicrosPer1m": 500000,
+        "cacheWrite5mMicrosPer1m": 6250000,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-daybreak-red-latest": {
+        "inputMicrosPer1m": 12500000,
+        "outputMicrosPer1m": 75000000,
+        "cacheReadMicrosPer1m": 1250000,
+        "cacheWrite5mMicrosPer1m": 15625000,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-image-1.5": {
+        "inputMicrosPer1m": 5000000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 1250000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-image-1.5-2025-12-16": {
+        "inputMicrosPer1m": 5000000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 1250000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-realtime": {
+        "inputMicrosPer1m": 4000000,
+        "outputMicrosPer1m": 16000000,
+        "cacheReadMicrosPer1m": 400000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-realtime-1.5": {
+        "inputMicrosPer1m": 4000000,
+        "outputMicrosPer1m": 16000000,
+        "cacheReadMicrosPer1m": 400000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-realtime-2": {
+        "inputMicrosPer1m": 4000000,
+        "outputMicrosPer1m": 24000000,
+        "cacheReadMicrosPer1m": 400000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-realtime-2.1": {
+        "inputMicrosPer1m": 4000000,
+        "outputMicrosPer1m": 24000000,
+        "cacheReadMicrosPer1m": 400000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-realtime-2.1-mini": {
+        "inputMicrosPer1m": 600000,
+        "outputMicrosPer1m": 2400000,
+        "cacheReadMicrosPer1m": 60000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-realtime-2025-08-28": {
+        "inputMicrosPer1m": 4000000,
+        "outputMicrosPer1m": 16000000,
+        "cacheReadMicrosPer1m": 400000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-realtime-mini": {
+        "inputMicrosPer1m": 600000,
+        "outputMicrosPer1m": 2400000,
+        "cacheReadMicrosPer1m": 60000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-realtime-mini-2025-12-15": {
+        "inputMicrosPer1m": 600000,
+        "outputMicrosPer1m": 2400000,
+        "cacheReadMicrosPer1m": 60000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-rosalind-discovery": {
+        "inputMicrosPer1m": 5000000,
+        "outputMicrosPer1m": 25000000,
+        "cacheReadMicrosPer1m": 500000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gpt-rosalind-research": {
+        "inputMicrosPer1m": 5000000,
+        "outputMicrosPer1m": 25000000,
+        "cacheReadMicrosPer1m": 500000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "o1": {
+        "inputMicrosPer1m": 15000000,
+        "outputMicrosPer1m": 60000000,
+        "cacheReadMicrosPer1m": 7500000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "o1-2024-12-17": {
+        "inputMicrosPer1m": 15000000,
+        "outputMicrosPer1m": 60000000,
+        "cacheReadMicrosPer1m": 7500000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "o1-pro": {
+        "inputMicrosPer1m": 150000000,
+        "outputMicrosPer1m": 600000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "o1-pro-2025-03-19": {
+        "inputMicrosPer1m": 150000000,
+        "outputMicrosPer1m": 600000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "o3": {
+        "inputMicrosPer1m": 2000000,
+        "outputMicrosPer1m": 8000000,
+        "cacheReadMicrosPer1m": 500000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "o3-2025-04-16": {
+        "inputMicrosPer1m": 2000000,
+        "outputMicrosPer1m": 8000000,
+        "cacheReadMicrosPer1m": 500000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "o3-deep-research": {
+        "inputMicrosPer1m": 10000000,
+        "outputMicrosPer1m": 40000000,
+        "cacheReadMicrosPer1m": 2500000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "o3-deep-research-2025-06-26": {
+        "inputMicrosPer1m": 10000000,
+        "outputMicrosPer1m": 40000000,
+        "cacheReadMicrosPer1m": 2500000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "o3-mini": {
+        "inputMicrosPer1m": 1100000,
+        "outputMicrosPer1m": 4400000,
+        "cacheReadMicrosPer1m": 550000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "o3-mini-2025-01-31": {
+        "inputMicrosPer1m": 1100000,
+        "outputMicrosPer1m": 4400000,
+        "cacheReadMicrosPer1m": 550000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "o3-pro": {
+        "inputMicrosPer1m": 20000000,
+        "outputMicrosPer1m": 80000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "o3-pro-2025-06-10": {
+        "inputMicrosPer1m": 20000000,
+        "outputMicrosPer1m": 80000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "o4-mini": {
+        "inputMicrosPer1m": 1100000,
+        "outputMicrosPer1m": 4400000,
+        "cacheReadMicrosPer1m": 275000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "o4-mini-2025-04-16": {
+        "inputMicrosPer1m": 1100000,
+        "outputMicrosPer1m": 4400000,
+        "cacheReadMicrosPer1m": 275000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "o4-mini-deep-research": {
+        "inputMicrosPer1m": 2000000,
+        "outputMicrosPer1m": 8000000,
+        "cacheReadMicrosPer1m": 500000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "o4-mini-deep-research-2025-06-26": {
+        "inputMicrosPer1m": 2000000,
+        "outputMicrosPer1m": 8000000,
+        "cacheReadMicrosPer1m": 500000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "omni-moderation-2024-09-26": {
+        "inputMicrosPer1m": 0,
+        "outputMicrosPer1m": 0,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "omni-moderation-csam-latest": {
+        "inputMicrosPer1m": 0,
+        "outputMicrosPer1m": 0,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "omni-moderation-latest": {
+        "inputMicrosPer1m": 0,
+        "outputMicrosPer1m": 0,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "text-embedding-3-large": {
+        "inputMicrosPer1m": 130000,
+        "outputMicrosPer1m": 0,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "text-embedding-3-small": {
+        "inputMicrosPer1m": 20000,
+        "outputMicrosPer1m": 0,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "text-embedding-ada-002": {
+        "inputMicrosPer1m": 100000,
+        "outputMicrosPer1m": 0,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "text-embedding-ada-002-v2": {
+        "inputMicrosPer1m": 100000,
+        "outputMicrosPer1m": 0,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      }
+    },
+    "anthropic": {
+      "claude-3-5-haiku": {
+        "inputMicrosPer1m": 800000,
+        "outputMicrosPer1m": 4000000,
+        "cacheReadMicrosPer1m": 80000,
+        "cacheWrite5mMicrosPer1m": 1000000,
+        "cacheWrite1hMicrosPer1m": 1600000
+      },
+      "claude-3-7-sonnet": {
+        "inputMicrosPer1m": 3000000,
+        "outputMicrosPer1m": 15000000,
+        "cacheReadMicrosPer1m": 300000,
+        "cacheWrite5mMicrosPer1m": 3750000,
+        "cacheWrite1hMicrosPer1m": 6000000
+      },
+      "claude-fable-5": {
+        "inputMicrosPer1m": 10000000,
+        "outputMicrosPer1m": 50000000,
+        "cacheReadMicrosPer1m": 1000000,
+        "cacheWrite5mMicrosPer1m": 12500000,
+        "cacheWrite1hMicrosPer1m": 20000000
+      },
+      "claude-fable-5-1": {
+        "inputMicrosPer1m": 10000000,
+        "outputMicrosPer1m": 50000000,
+        "cacheReadMicrosPer1m": 250000,
+        "cacheWrite5mMicrosPer1m": 12500000,
+        "cacheWrite1hMicrosPer1m": 20000000
+      },
+      "claude-fable-5-2": {
+        "inputMicrosPer1m": 8000000,
+        "outputMicrosPer1m": 40000000,
+        "cacheReadMicrosPer1m": 200000,
+        "cacheWrite5mMicrosPer1m": 10000000,
+        "cacheWrite1hMicrosPer1m": 16000000
+      },
+      "claude-haiku-4-5": {
+        "inputMicrosPer1m": 1000000,
+        "outputMicrosPer1m": 5000000,
+        "cacheReadMicrosPer1m": 100000,
+        "cacheWrite5mMicrosPer1m": 1250000,
+        "cacheWrite1hMicrosPer1m": 2000000
+      },
+      "claude-haiku-4-5-20251001": {
+        "inputMicrosPer1m": 1000000,
+        "outputMicrosPer1m": 5000000,
+        "cacheReadMicrosPer1m": 100000,
+        "cacheWrite5mMicrosPer1m": 1250000,
+        "cacheWrite1hMicrosPer1m": 2000000
+      },
+      "claude-haiku-5-5": {
+        "inputMicrosPer1m": 100000,
+        "outputMicrosPer1m": 500000,
+        "cacheReadMicrosPer1m": 10000,
+        "cacheWrite5mMicrosPer1m": 125000,
+        "cacheWrite1hMicrosPer1m": 200000
+      },
+      "claude-mythos-5": {
+        "inputMicrosPer1m": 10000000,
+        "outputMicrosPer1m": 50000000,
+        "cacheReadMicrosPer1m": 1000000,
+        "cacheWrite5mMicrosPer1m": 12500000,
+        "cacheWrite1hMicrosPer1m": 20000000
+      },
+      "claude-mythos-5-1": {
+        "inputMicrosPer1m": 10000000,
+        "outputMicrosPer1m": 50000000,
+        "cacheReadMicrosPer1m": 250000,
+        "cacheWrite5mMicrosPer1m": 12500000,
+        "cacheWrite1hMicrosPer1m": 20000000
+      },
+      "claude-mythos-5-2": {
+        "inputMicrosPer1m": 8000000,
+        "outputMicrosPer1m": 40000000,
+        "cacheReadMicrosPer1m": 200000,
+        "cacheWrite5mMicrosPer1m": 10000000,
+        "cacheWrite1hMicrosPer1m": 16000000
+      },
+      "claude-mythos-preview": {
+        "inputMicrosPer1m": 10000000,
+        "outputMicrosPer1m": 50000000,
+        "cacheReadMicrosPer1m": 1000000,
+        "cacheWrite5mMicrosPer1m": 12500000,
+        "cacheWrite1hMicrosPer1m": 20000000
+      },
+      "claude-opus-4-5": {
+        "inputMicrosPer1m": 5000000,
+        "outputMicrosPer1m": 25000000,
+        "cacheReadMicrosPer1m": 500000,
+        "cacheWrite5mMicrosPer1m": 6250000,
+        "cacheWrite1hMicrosPer1m": 10000000
+      },
+      "claude-opus-4-5-20251101": {
+        "inputMicrosPer1m": 5000000,
+        "outputMicrosPer1m": 25000000,
+        "cacheReadMicrosPer1m": 500000,
+        "cacheWrite5mMicrosPer1m": 6250000,
+        "cacheWrite1hMicrosPer1m": 10000000
+      },
+      "claude-opus-4-6": {
+        "inputMicrosPer1m": 5000000,
+        "outputMicrosPer1m": 25000000,
+        "cacheReadMicrosPer1m": 500000,
+        "cacheWrite5mMicrosPer1m": 6250000,
+        "cacheWrite1hMicrosPer1m": 10000000
+      },
+      "claude-opus-4-6-20260205": {
+        "inputMicrosPer1m": 5000000,
+        "outputMicrosPer1m": 25000000,
+        "cacheReadMicrosPer1m": 500000,
+        "cacheWrite5mMicrosPer1m": 6250000,
+        "cacheWrite1hMicrosPer1m": 10000000
+      },
+      "claude-opus-4-7": {
+        "inputMicrosPer1m": 5000000,
+        "outputMicrosPer1m": 25000000,
+        "cacheReadMicrosPer1m": 500000,
+        "cacheWrite5mMicrosPer1m": 6250000,
+        "cacheWrite1hMicrosPer1m": 10000000
+      },
+      "claude-opus-4-7-20260416": {
+        "inputMicrosPer1m": 5000000,
+        "outputMicrosPer1m": 25000000,
+        "cacheReadMicrosPer1m": 500000,
+        "cacheWrite5mMicrosPer1m": 6250000,
+        "cacheWrite1hMicrosPer1m": 10000000
+      },
+      "claude-opus-4-8": {
+        "inputMicrosPer1m": 5000000,
+        "outputMicrosPer1m": 25000000,
+        "cacheReadMicrosPer1m": 500000,
+        "cacheWrite5mMicrosPer1m": 6250000,
+        "cacheWrite1hMicrosPer1m": 10000000
+      },
+      "claude-opus-5": {
+        "inputMicrosPer1m": 5000000,
+        "outputMicrosPer1m": 25000000,
+        "cacheReadMicrosPer1m": 500000,
+        "cacheWrite5mMicrosPer1m": 6250000,
+        "cacheWrite1hMicrosPer1m": 10000000
+      },
+      "claude-opus-5-5": {
+        "inputMicrosPer1m": 4000000,
+        "outputMicrosPer1m": 20000000,
+        "cacheReadMicrosPer1m": 200000,
+        "cacheWrite5mMicrosPer1m": 5000000,
+        "cacheWrite1hMicrosPer1m": 8000000
+      },
+      "claude-sonnet-4-5": {
+        "inputMicrosPer1m": 3000000,
+        "outputMicrosPer1m": 15000000,
+        "cacheReadMicrosPer1m": 300000,
+        "cacheWrite5mMicrosPer1m": 3750000,
+        "cacheWrite1hMicrosPer1m": 6000000,
+        "longContextThresholdTokens": 200000,
+        "longContextInputBps": 20000,
+        "longContextOutputBps": 15000
+      },
+      "claude-sonnet-4-5-20250929": {
+        "inputMicrosPer1m": 3000000,
+        "outputMicrosPer1m": 15000000,
+        "cacheReadMicrosPer1m": 300000,
+        "cacheWrite5mMicrosPer1m": 3750000,
+        "cacheWrite1hMicrosPer1m": 6000000
+      },
+      "claude-sonnet-4-6": {
+        "inputMicrosPer1m": 3000000,
+        "outputMicrosPer1m": 15000000,
+        "cacheReadMicrosPer1m": 300000,
+        "cacheWrite5mMicrosPer1m": 3750000,
+        "cacheWrite1hMicrosPer1m": 6000000,
+        "longContextThresholdTokens": 200000,
+        "longContextInputBps": 20000,
+        "longContextOutputBps": 15000
+      },
+      "claude-sonnet-5": {
+        "inputMicrosPer1m": 2000000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 200000,
+        "cacheWrite5mMicrosPer1m": 2500000,
+        "cacheWrite1hMicrosPer1m": 4000000
+      },
+      "claude-sonnet-5-5": {
+        "inputMicrosPer1m": 2000000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 100000,
+        "cacheWrite5mMicrosPer1m": 2500000,
+        "cacheWrite1hMicrosPer1m": 4000000
+      }
+    },
+    "gemini": {
+      "deep-research-max-preview-04-2026": {
+        "inputMicrosPer1m": 2000000,
+        "outputMicrosPer1m": 12000000,
+        "cacheReadMicrosPer1m": 200000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "deep-research-preview-04-2026": {
+        "inputMicrosPer1m": 2000000,
+        "outputMicrosPer1m": 12000000,
+        "cacheReadMicrosPer1m": 200000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-2.0-flash": {
+        "inputMicrosPer1m": 100000,
+        "outputMicrosPer1m": 400000,
+        "cacheReadMicrosPer1m": 25000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-2.5-flash": {
+        "inputMicrosPer1m": 300000,
+        "outputMicrosPer1m": 2500000,
+        "cacheReadMicrosPer1m": 75000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-2.5-flash-image": {
+        "inputMicrosPer1m": 300000,
+        "outputMicrosPer1m": 2500000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-2.5-flash-lite": {
+        "inputMicrosPer1m": 100000,
+        "outputMicrosPer1m": 400000,
+        "cacheReadMicrosPer1m": 10000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-2.5-flash-native-audio-latest": {
+        "inputMicrosPer1m": 500000,
+        "outputMicrosPer1m": 2000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-2.5-flash-native-audio-preview-09-2025": {
+        "inputMicrosPer1m": 500000,
+        "outputMicrosPer1m": 2000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-2.5-flash-native-audio-preview-12-2025": {
+        "inputMicrosPer1m": 500000,
+        "outputMicrosPer1m": 2000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-2.5-flash-preview-tts": {
+        "inputMicrosPer1m": 500000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-2.5-pro": {
+        "inputMicrosPer1m": 1250000,
+        "outputMicrosPer1m": 10000000,
+        "cacheReadMicrosPer1m": 312500,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0,
+        "longContextThresholdTokens": 200000,
+        "longContextInputBps": 20000,
+        "longContextOutputBps": 15000
+      },
+      "gemini-2.5-pro-preview-tts": {
+        "inputMicrosPer1m": 1000000,
+        "outputMicrosPer1m": 20000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-3-flash-preview": {
+        "inputMicrosPer1m": 500000,
+        "outputMicrosPer1m": 3000000,
+        "cacheReadMicrosPer1m": 50000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-3-pro-image": {
+        "inputMicrosPer1m": 2000000,
+        "outputMicrosPer1m": 12000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-3.1-flash-image": {
+        "inputMicrosPer1m": 500000,
+        "outputMicrosPer1m": 3000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-3.1-flash-lite": {
+        "inputMicrosPer1m": 250000,
+        "outputMicrosPer1m": 1500000,
+        "cacheReadMicrosPer1m": 25000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-3.1-flash-lite-image": {
+        "inputMicrosPer1m": 250000,
+        "outputMicrosPer1m": 1500000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-3.1-flash-live-preview": {
+        "inputMicrosPer1m": 750000,
+        "outputMicrosPer1m": 4500000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-3.1-flash-tts-preview": {
+        "inputMicrosPer1m": 1000000,
+        "outputMicrosPer1m": 20000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-3.1-pro-preview": {
+        "inputMicrosPer1m": 2000000,
+        "outputMicrosPer1m": 12000000,
+        "cacheReadMicrosPer1m": 200000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-3.1-pro-preview-customtools": {
+        "inputMicrosPer1m": 2000000,
+        "outputMicrosPer1m": 12000000,
+        "cacheReadMicrosPer1m": 200000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-3.5-flash": {
+        "inputMicrosPer1m": 1500000,
+        "outputMicrosPer1m": 9000000,
+        "cacheReadMicrosPer1m": 150000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-3.5-flash-lite": {
+        "inputMicrosPer1m": 300000,
+        "outputMicrosPer1m": 2500000,
+        "cacheReadMicrosPer1m": 30000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-3.5-live-translate-preview": {
+        "inputMicrosPer1m": 3500000,
+        "outputMicrosPer1m": 21000000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-3.6-flash": {
+        "inputMicrosPer1m": 750000,
+        "outputMicrosPer1m": 3750000,
+        "cacheReadMicrosPer1m": 75000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-3.7-flash": {
+        "inputMicrosPer1m": 750000,
+        "outputMicrosPer1m": 3750000,
+        "cacheReadMicrosPer1m": 75000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-3.8-flash": {
+        "inputMicrosPer1m": 750000,
+        "outputMicrosPer1m": 3750000,
+        "cacheReadMicrosPer1m": 75000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-3.8-live": {
+        "inputMicrosPer1m": 750000,
+        "outputMicrosPer1m": 4500000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-3.8-live-extended-thinking": {
+        "inputMicrosPer1m": 750000,
+        "outputMicrosPer1m": 4500000,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-4-argon": {
+        "inputMicrosPer1m": 4000000,
+        "outputMicrosPer1m": 20000000,
+        "cacheReadMicrosPer1m": 200000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-4-carbon": {
+        "inputMicrosPer1m": 4000000,
+        "outputMicrosPer1m": 20000000,
+        "cacheReadMicrosPer1m": 200000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-4-hydrogen": {
+        "inputMicrosPer1m": 1500000,
+        "outputMicrosPer1m": 7500000,
+        "cacheReadMicrosPer1m": 75000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-4-neon": {
+        "inputMicrosPer1m": 3000000,
+        "outputMicrosPer1m": 15000000,
+        "cacheReadMicrosPer1m": 150000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-embedding-001": {
+        "inputMicrosPer1m": 150000,
+        "outputMicrosPer1m": 0,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-embedding-2": {
+        "inputMicrosPer1m": 200000,
+        "outputMicrosPer1m": 0,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-exp-1206": {
+        "inputMicrosPer1m": 300000,
+        "outputMicrosPer1m": 2500000,
+        "cacheReadMicrosPer1m": 30000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-flash-latest": {
+        "inputMicrosPer1m": 750000,
+        "outputMicrosPer1m": 3750000,
+        "cacheReadMicrosPer1m": 75000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-flash-lite-latest": {
+        "inputMicrosPer1m": 300000,
+        "outputMicrosPer1m": 2500000,
+        "cacheReadMicrosPer1m": 30000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-helium": {
+        "inputMicrosPer1m": 1500000,
+        "outputMicrosPer1m": 7500000,
+        "cacheReadMicrosPer1m": 75000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemini-pro-latest": {
+        "inputMicrosPer1m": 2000000,
+        "outputMicrosPer1m": 12000000,
+        "cacheReadMicrosPer1m": 200000,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemma-4-26b-a4b-it": {
+        "inputMicrosPer1m": 0,
+        "outputMicrosPer1m": 0,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      },
+      "gemma-4-31b-it": {
+        "inputMicrosPer1m": 0,
+        "outputMicrosPer1m": 0,
+        "cacheReadMicrosPer1m": 0,
+        "cacheWrite5mMicrosPer1m": 0,
+        "cacheWrite1hMicrosPer1m": 0
+      }
+    }
+  }
+}

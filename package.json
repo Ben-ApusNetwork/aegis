@@ -1,0 +1,36 @@
+{
+  "name": "aegis",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-key-exposure AI agent gateway (M3: Google Workspace OIDC + Gemini proxy + dashboard + Keychain daemon + launchd + doctor & team Skills)",
+  "bin": {
+    "aegis": "./cli/index.mjs"
+  },
+  "scripts": {
+    "dev": "X_LOCAL_OBSERVABILITY=false WRANGLER_HIDE_BANNER=true wrangler dev --local --port 8787",
+    "deploy": "wrangler deploy",
+    "db:init:local": "wrangler d1 execute aegis-db --local --file=schema.sql",
+    "db:init:remote": "wrangler d1 execute aegis-db --remote --file=schema.sql",
+    "prices:sync": "node scripts/sync-prices.mjs",
+    "typecheck": "tsc --noEmit && for f in cli/*.mjs; do node --check \"$f\" || exit 1; done",
+    "verify:m0": "node scripts/verify-aegis.mjs --m0",
+    "verify:m1": "node scripts/verify-aegis.mjs --m1",
+    "verify:m2": "node scripts/verify-aegis.mjs --m2",
+    "verify:m3": "node scripts/verify-aegis.mjs --m3",
+    "verify:all": "node scripts/verify-aegis.mjs --all",
+    "verify": "node scripts/verify-aegis.mjs --all",
+    "aegis": "node cli/index.mjs",
+    "smoke:real": "node scripts/smoke-real.mjs"
+  },
+  "dependencies": {
+    "hono": "^4.13.27"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250214.0",
+    "@types/node": "^22.13.0",
+    "playwright-core": "^1.58.0",
+    "typescript": "^5.8.2",
+    "wrangler": "^4.176.0"
+  }
+}
